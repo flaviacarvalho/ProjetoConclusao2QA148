@@ -53,4 +53,4 @@ O trecho na listagem, a mensagem de confirmação e o ID da compra passaram. `Pe
 
 ## Vídeo demonstrativo
 
-[Assistir à execução das duas versões](evidencias/demonstracao.webm)
+[Assistir à execução das duas versões no GitHub Pages](https://flaviacarvalho.github.io/ProjetoConclusao2QA148/evidencias/demonstracao.webm)
